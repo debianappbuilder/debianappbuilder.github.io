@@ -15,7 +15,25 @@
   --neon: #ff3b5c;
   --neon-glow: #ff6b7a;
 }
-
+.warn{
+  display:flex;
+  z-index: 100;
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: start;
+  align-items: center;
+  justify-content: center;
+}
+.warn button{
+  width:25%;
+}
+.warn a{
+  color: var(--neon);
+}
 * {
   box-sizing: border-box;
 }

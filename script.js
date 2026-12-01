@@ -61,3 +61,6 @@ if (document.readyState === "loading") {
 } else {
   initializePage();
 }
+function removeWarn(){
+  document.getElementById("warn").style.display = 'none';
+}
